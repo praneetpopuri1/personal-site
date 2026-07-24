@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Praneet Popuri"
+  description="Personal site and blog of Praneet Popuri."
+>
+  <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <div class="flex flex-col-reverse items-center gap-8 sm:flex-row sm:items-center">
+      <div>
+        <h1 class="text-4xl font-bold tracking-tight text-neutral-900 dark:text-neutral-100">
+          Hi, my name is Praneet Popuri.
+        </h1>
+        <p class="mt-4 max-w-[60ch] text-lg leading-8 text-neutral-600 dark:text-neutral-300">
+          I am an undergraduate student studying computer science at University of Wisconsin-Madison. 
+          This website is to show some of the stuff I am working on and write about it. 
+          Recently I have been working on a project that utilizes an Agentic Video Editor so  <a href="/blog/agentic-video-editor/" class="underline decoration-2 underline-offset-2 hover:decoration-4">I wrote a technical breakdown of it</a>.
+          My expertise is in AI broadly and more recently AI Agents.
+          I have taken all sorts of classes on AI and had hands-on experience at research labs and as an AI Engineer intern.
+          I am also looking for work after I graduate in May 2027. In my free time I like to read books, go on runs, and lift weights.
+          I am reading the Count of Monte Cristo right now. And my favorite video game is Mario Odyssey.
+        </p>
+      </div>
+      <div class="flex shrink-0 flex-col items-center gap-3">
+        <img
+          src="/images/headShot-with-backrgound.png"
+          alt="Praneet Popuri"
+          class="h-40 w-40 rounded-full object-cover ring-2 ring-neutral-200 dark:ring-neutral-800 sm:h-48 sm:w-48"
+        />
+        <div class="flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm">
+          <a href="/Praneet_s_Resume.pdf" class="underline decoration-2 underline-offset-2 hover:decoration-4">Resume</a>
+          <a href="mailto:Popuri2@wisc.edu" class="underline decoration-2 underline-offset-2 hover:decoration-4">Email</a>
+          <a href="https://github.com/praneetpopuri1" target="_blank" rel="noopener noreferrer" class="underline decoration-2 underline-offset-2 hover:decoration-4">GitHub</a>
+          <a href="https://www.linkedin.com/in/praneet-popuri-6892081a2" target="_blank" rel="noopener noreferrer" class="underline decoration-2 underline-offset-2 hover:decoration-4">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
